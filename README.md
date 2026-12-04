@@ -1,3 +1,80 @@
+# Capitalismo Límbico, Crise de Adoecimento Aditivo e Inércia Legislativa no Brasil: Protocolo de Auditoria Documental das Proposições no Congresso Nacional em Cotejo com o ECA Digital (Lei nº 15.211/2025)
+
+[![OSF DOI](https://img.shields.io/badge/OSF%20Registration-10.17605%2FOSF.IO%2FZRKC7-blue.svg)](https://doi.org/10.17605/OSF.IO/ZRKC7)
+[![Zenodo Concept DOI](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.19017496-0298db.svg)](https://doi.org/10.5281/zenodo.19017496)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](#direitos-autorais-e-licenciamento-v1000)
+[![Institution: UFCAT / PPGGO](https://img.shields.io/badge/Institution-UFCAT%20%2F%20PPGGO-green.svg)](https://www.ufcat.edu.br/)
+[![Version](https://img.shields.io/badge/Version-v10.0.0-orange.svg)](#arquitetura-de-cust%C3%B3dia-e-anterioridade-cient%C3%ADfica-v1000)
+
+> **REGISTRO DE ATUALIZAÇÃO DE VERSÃO (V10.0.0)**  
+> **Linhagem Matriz (Concept DOI Zenodo):** [`10.5281/zenodo.19017496`](https://doi.org/10.5281/zenodo.19017496)  
+> **Registro de Protocolo Específico (OSF Registries):** [`10.17605/OSF.IO/ZRKC7`](https://doi.org/10.17605/OSF.IO/ZRKC7)  
+> **Acervos Mestres sob Embargo (OSF):** `https://osf.io/g7tnc/` e `https://osf.io/he8g3/`
+
+---
+
+## Metadados Institucionais e Acadêmicos (V10.0.0)
+
+| Parâmetro | Especificação Institucional |
+| :--- | :--- |
+| **Autores** | Vicente de Paulo Silva e Oliveira ([ORCID: 0009-0006-4436-0915](https://orcid.org/0009-0006-4436-0915) • `vicente.oliveira@ufcat.edu.br` / `profvicdeloliveira@gmail.com`)<br>Marcos Paulo Silva Oliveira ([ORCID: 0009-0001-5977-6650](https://orcid.org/0009-0001-5977-6650) • Bacharel em Psicologia — FAESSA/Uniessa) |
+| **Instituição / Programa** | Universidade Federal de Catalão (UFCAT) — Programa de Pós-Graduação em Gestão Organizacional (PPGGO — Área Interdisciplinar) |
+| **Modalidade** | Protocolo de Auditoria Documental Legislativa (Registro Retrospectivo) & Capítulo de Livro Científico (em preparação editorial) |
+| **Área Temática** | Interdisciplinar — Direito Constitucional e Regulatório, Psicopatologia das Adicções / Saúde Coletiva e Gestão Organizacional |
+| **Marco Legal de Cotejo** | Estatuto Digital da Criança e do Adolescente — ECA Digital (Lei nº 15.211/2025, alterada pela Lei nº 15.504/2026) |
+| **Corpus Auditado** | 30 proposições legislativas federais ativas (1 PEC e 29 PLs: 22 na Câmara dos Deputados e 8 no Senado Federal) em 5 eixos regulatórios (60 referências sob ABNT NBR 6023:2025) |
+| **Data-Base da Auditoria / Registro** | Corte legislativo: 1º de dezembro de 2026 • Registro OSF: 4 de dezembro de 2026 |
+
+---
+
+## Resumo Executivo (Abstract)
+
+### [PT-BR] Português
+O recrudescimento das patologias aditivas — abrangendo desde os transtornos por uso de substâncias (DSM-5-TR e CID-11, códigos 6C50–6C5Z) até os circuitos compulsivos engendrados por arquiteturas algorítmicas de captura atencional — expõe a insuficiência do paradigma biomédico estrito e desnuda a operação estrutural do **capitalismo límbico** e do **capitalismo de vigilância** sobre sujeitos marcados por assimetria socioeconômica e neurodesenvolvimental (modelo de sistemas duais). Sob matriz interdisciplinar (Direito, Psicologia/Saúde Coletiva e Gestão Organizacional), esta versão consolida o protocolo de auditoria teórico-documental e normativo-empírica que coteja o **Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025, alterada pela Lei nº 15.504/2026)** com um corpus fechado de **30 proposições legislativas federais** verificadas nos portais oficiais da Câmara dos Deputados e do Senado Federal em **1º de dezembro de 2026**, distribuídas em cinco eixos regulatórios. Os achados evidenciam pronunciada antinomia institucional: enquanto o núcleo oligopolista das grandes corporações tecnológicas (*Magnificent Seven*) atinge capitalização consolidada da ordem de US$ 22,89 trilhões e receita anual superior a US$ 2,15 trilhões em 2025 (SEC/FMI), 100% do acervo normativo suplementar auditado permanece obstado em gargalos regimentais — paralisando a integridade mental constitucional (PEC nº 29/2023), o marco da IA (PL nº 2.338/2023), a responsabilização sistêmica (PL nº 2.630/2020), a vedação de *dark patterns*, a certificação etária e a prioridade psicológica no SUS —, ao passo que emergem iniciativas de contramovimento voltadas a comprimir o regime sancionatório do estatuto vigente (Eixo 5). Propõe-se uma arquitetura decisória em três camadas ancorada no art. 227 da Constituição Federal e no princípio constitucional da precaução, demarcando-se a transição para a etapa empírica prospectiva (mapeamento bibliométrico e metanálise multinível PRISMA-P/BIBLIO, 2012–2026).
+
+### [EN] English
+The escalation of addictive disorders—spanning classical substance use disorders (DSM-5-TR and ICD-11, codes 6C50–6C5Z) and compulsive behavioral patterns engineered by algorithmic attention-capture architectures—exposes the insufficiency of strict biomedical reductionism and lays bare the structural operation of **limbic capitalism** and **surveillance capitalism** upon individuals marked by socioeconomic and neurodevelopmental asymmetry (dual-systems model). Adopting an interdisciplinary framework integrating Constitutional/Regulatory Law, Addiction Psychopathology/Public Health, and Organizational Management, this release registers the theoretical-documentary and normative-empirical audit protocol benchmarking Brazil's **Digital Statute of the Child and Adolescent (ECA Digital — Law No. 15,211/2025, amended by Law No. 15,504/2026)** against a closed corpus of **30 active federal legislative proposals** verified directly on the official portals of the Chamber of Deputies (n = 22) and Federal Senate (n = 8) on **December 1, 2026**, categorized across five regulatory axes. Findings reveal a stark institutional antinomy: amid extreme corporate-state economic asymmetry (2025 Magnificent Seven market capitalization of ~US$ 22.89 trillion and revenue >US$ 2.15 trillion, per SEC/IMF benchmarks), 100% of audited supplementary bills remain stalled in procedural bottlenecks—blocking constitutional mental integrity (PEC No. 29/2023), high-risk AI governance (PL No. 2,338/2023), systemic platform liability (PL No. 2,630/2020), objective bans on *dark patterns*, certified age verification, and public mental health (SUS) priority—while deregulatory counter-movements seek to narrow the sanctioning scope of Law No. 15,211/2025 (Axis 5). A three-tier legislative prioritization framework grounded in Article 227 of the Brazilian Federal Constitution and the precautionary principle is established, explicitly demarcating the prospective PRISMA-P/BIBLIO bibliometric and multilevel meta-analytic stage (2012–2026).
+
+---
+
+## Arquitetura de Custódia e Anterioridade Científica (V10.0.0)
+
+Esta versão integra e atualiza o ecossistema canônico de preservação perpétua e rastreabilidade científica do programa longitudinal *Dignidade Humana: pacto civilizatório transcultural multimilenar e seu processo de desconstrução atual* (início empírico em 2012; sistematização documental desde 2023; embargo controlado desde 2026):
+
+1. **Acervos Mestres Fechados (Sob Embargo — OSF):** `https://osf.io/g7tnc/` e `https://osf.io/he8g3/` *(Eixos jurídico-dogmático, filosófico, antropológico e sociológico-comportamental, bases brutas e manuscritos inéditos)*.
+2. **Registro Canônico do Protocolo de Auditoria (OSF Registries DOI):** [`10.17605/OSF.IO/ZRKC7`](https://doi.org/10.17605/OSF.IO/ZRKC7) *(Protocolo bilíngue registrado em 4 de dezembro de 2026)*.
+3. **Repositório Canônico CERN / Zenodo (Concept DOI Matriz):** [`10.5281/zenodo.19017496`](https://doi.org/10.5281/zenodo.19017496) *(Linhagem de versionamento perpétuo sincronizada via GitHub Release `v10.0.0`)*.
+
+---
+
+## Direitos Autorais e Licenciamento (V10.0.0)
+
+O manuscrito integral do capítulo de livro permanece sob **embargo parcial - acesso restrito** até sua publicação oficial na obra coletiva vinculada ao PPGGO/UFCAT, resguardando o ineditismo exigido pela editora e os direitos autorais (Lei nº 9.610/1998 e Convenção de Berna). Os metadados públicos e o protocolo de rastreabilidade encontram-se disponibilizados no ecossistema OSF/GitHub/Zenodo para fins de anterioridade científica e citação cruzada pós-publicação (SSRN, ResearchGate, ORCID e Lattes).
+
+---
+
+## Como Citar (V10.0.0)
+
+### ABNT NBR 6023:2025
+OLIVEIRA, Vicente de Paulo Silva e; OLIVEIRA, Marcos Paulo Silva. **Capitalismo Límbico, Crise de Adoecimento Aditivo e Inércia Legislativa no Brasil**: protocolo de auditoria documental das proposições no Congresso Nacional em cotejo com o ECA Digital (Lei nº 15.211/2025). Versão v10.0.0. *OSF Registries*, 4 dez. 2026. DOI: https://doi.org/10.17605/OSF.IO/ZRKC7. Sincronizado via CERN/Zenodo Concept DOI: https://doi.org/10.5281/zenodo.19017496.
+
+### BibTeX
+```bibtex
+@misc{oliveira2026capitalismo_limbico_osf,
+  author       = {Oliveira, Vicente de Paulo Silva e and Oliveira, Marcos Paulo Silva},
+  title        = {Capitalismo L{\'i}mbico, Crise de Adoecimento Aditivo e In{\'e}rcia Legislativa no Brasil: Protocolo de Auditoria Documental das Proposi{\c{c}}{\~o}es no Congresso Nacional em Cotejo com o ECA Digital (Lei n{\textordmasculine} 15.211/2025)},
+  year         = {2026},
+  month        = dec,
+  publisher    = {OSF Registries},
+  version      = {v10.0.0},
+  doi          = {10.17605/OSF.IO/ZRKC7},
+  url          = {[https://doi.org/10.17605/OSF.IO/ZRKC7](https://doi.org/10.17605/OSF.IO/ZRKC7)},
+  note         = {PPGGO/UFCAT. Zenodo Concept DOI: [https://doi.org/10.5281/zenodo.19017496](https://doi.org/10.5281/zenodo.19017496)}
+}
+```
+
+---
+
 # Convergência Instrumental e Reward Hacking em Agentes de IA: O Colapso da Culpabilidade Penal e a Salvaguarda da Dignidade Humana Autoral
 
 [![OSF DOI](https://img.shields.io/badge/OSF%20Registration-10.17605%2FOSF.IO%2FGA2D7-blue.svg)](https://doi.org/10.17605/OSF.IO/GA2D7)
